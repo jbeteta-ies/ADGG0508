@@ -1,0 +1,31 @@
+site_name: ADGG0058 - Grabación de datos
+site_description: Material del curso ADGG0058 - Grabación de datos
+site_author: Javier Beteta
+site_url: https://jbeteta-ies.github.io/ADGG0058/
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: indigo
+  font:
+    text: Roboto
+    code: Roboto Mono
+nav:
+  - Inicio: index.md
+  - UF0512 (Transmisión de datos):
+      - Introducción: MF2/UF0512/uf0512.md
+      - dia1: MF2/UF0512/01_day.md
+      - dia2: MF2/UF0512/02_day.md
+      - dia3: MF2/UF0512/03_day.md
+      - dia4: MF2/UF0512/04_day.md
+      - dia5: MF2/UF0512/05_day.md
+      - dia6: MF2/UF0512/06_day.md
+      - dia7: MF2/UF0512/07_day.md
+      - dia8: MF2/UF0512/08_day.md
+  - MF0973_1 (Grabación de datos):
+      - Introducción: MF1/mf.md
+      - dia1: MF1/01_day.md
+      - dia2: MF1/02_day.md
+      - dia3: MF1/03_day.md
+      - dia4: MF1/04_day.md
+      - dia5: MF1/05_day.md

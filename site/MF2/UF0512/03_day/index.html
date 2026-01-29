@@ -1,0 +1,2138 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Material del curso ADGG0058 - Grabación de datos">
+      
+      
+        <meta name="author" content="Javier Beteta">
+      
+      
+        <link rel="canonical" href="https://jbeteta-ies.github.io/ADGG0058/MF2/UF0512/03_day/">
+      
+      
+        <link rel="prev" href="../02_day/">
+      
+      
+        <link rel="next" href="../04_day/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>dia3 - ADGG0058 - Grabación de datos</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#dia-3-uso-practico-del-pen-drive-y-nociones-basicas-de-seguridad-informatica" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="ADGG0058 - Grabación de datos" class="md-header__button md-logo" aria-label="ADGG0058 - Grabación de datos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ADGG0058 - Grabación de datos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              dia3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="ADGG0058 - Grabación de datos" class="md-nav__button md-logo" aria-label="ADGG0058 - Grabación de datos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ADGG0058 - Grabación de datos
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UF0512 (Transmisión de datos)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UF0512 (Transmisión de datos)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../uf0512/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#horario-1500-2000-con-descanso-de-1715-a-1800" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1500-1530-introduccion-al-uso-del-pen-drive-y-unidades-de-almacenamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:00 - 15:30: Introducción al Uso del Pen Drive y Unidades de Almacenamiento
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="15:00 - 15:30: Introducción al Uso del Pen Drive y Unidades de Almacenamiento">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1530-1600-guardar-informacion-del-navegador-en-el-pen-drive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:30 - 16:00: Guardar Información del Navegador en el Pen Drive
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="15:30 - 16:00: Guardar Información del Navegador en el Pen Drive">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1600-1630-generar-ficheros-y-guardarlos-en-el-pen-drive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:00 - 16:30: Generar Ficheros y Guardarlos en el Pen Drive
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="16:00 - 16:30: Generar Ficheros y Guardarlos en el Pen Drive">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1630-1715-nociones-basicas-de-seguridad-informatica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:30 - 17:15: Nociones Básicas de Seguridad Informática
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="16:30 - 17:15: Nociones Básicas de Seguridad Informática">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1715-1800-descanso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17:15 - 18:00: Descanso
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1800-1830-aplicaciones-de-gestion-de-contrasenas-llaveros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:00 - 18:30: Aplicaciones de Gestión de Contraseñas (Llaveros)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="18:00 - 18:30: Aplicaciones de Gestión de Contraseñas (Llaveros)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1830-1900-incibe-que-es-y-como-utilizarlo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:30 - 19:00: INCIBE - Qué es y Cómo Utilizarlo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="18:30 - 19:00: INCIBE - Qué es y Cómo Utilizarlo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1900-1930-repaso-de-contrasenas-seguras-y-seguridad-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:00 - 19:30: Repaso de Contraseñas Seguras y Seguridad en la Web
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="19:00 - 19:30: Repaso de Contraseñas Seguras y Seguridad en la Web">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1930-2000-cierre-de-la-clase-y-resolucion-de-dudas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:30 - 20:00: Cierre de la Clase y Resolución de Dudas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="19:30 - 20:00: Cierre de la Clase y Resolución de Dudas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-de-la-clase-del-dia-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen de la clase del Día 3
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MF0973_1 (Grabación de datos)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MF0973_1 (Grabación de datos)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/mf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/01_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/02_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/03_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/04_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/05_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#horario-1500-2000-con-descanso-de-1715-a-1800" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1500-1530-introduccion-al-uso-del-pen-drive-y-unidades-de-almacenamiento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:00 - 15:30: Introducción al Uso del Pen Drive y Unidades de Almacenamiento
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="15:00 - 15:30: Introducción al Uso del Pen Drive y Unidades de Almacenamiento">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1530-1600-guardar-informacion-del-navegador-en-el-pen-drive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:30 - 16:00: Guardar Información del Navegador en el Pen Drive
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="15:30 - 16:00: Guardar Información del Navegador en el Pen Drive">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1600-1630-generar-ficheros-y-guardarlos-en-el-pen-drive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:00 - 16:30: Generar Ficheros y Guardarlos en el Pen Drive
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="16:00 - 16:30: Generar Ficheros y Guardarlos en el Pen Drive">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1630-1715-nociones-basicas-de-seguridad-informatica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:30 - 17:15: Nociones Básicas de Seguridad Informática
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="16:30 - 17:15: Nociones Básicas de Seguridad Informática">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1715-1800-descanso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17:15 - 18:00: Descanso
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1800-1830-aplicaciones-de-gestion-de-contrasenas-llaveros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:00 - 18:30: Aplicaciones de Gestión de Contraseñas (Llaveros)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="18:00 - 18:30: Aplicaciones de Gestión de Contraseñas (Llaveros)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1830-1900-incibe-que-es-y-como-utilizarlo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:30 - 19:00: INCIBE - Qué es y Cómo Utilizarlo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="18:30 - 19:00: INCIBE - Qué es y Cómo Utilizarlo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#puntos-clave_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Puntos clave:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recursos_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursos:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1900-1930-repaso-de-contrasenas-seguras-y-seguridad-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:00 - 19:30: Repaso de Contraseñas Seguras y Seguridad en la Web
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="19:00 - 19:30: Repaso de Contraseñas Seguras y Seguridad en la Web">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1930-2000-cierre-de-la-clase-y-resolucion-de-dudas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:30 - 20:00: Cierre de la Clase y Resolución de Dudas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="19:30 - 20:00: Cierre de la Clase y Resolución de Dudas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#objetivo_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objetivo:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actividad_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividad:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-de-la-clase-del-dia-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen de la clase del Día 3
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="dia-3-uso-practico-del-pen-drive-y-nociones-basicas-de-seguridad-informatica"><strong>Día 3: Uso Práctico del Pen Drive y Nociones Básicas de Seguridad Informática</strong></h1>
+<h2 id="horario-1500-2000-con-descanso-de-1715-a-1800"><strong>Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)</strong></h2>
+<hr />
+<h3 id="1500-1530-introduccion-al-uso-del-pen-drive-y-unidades-de-almacenamiento"><strong>15:00 - 15:30: Introducción al Uso del Pen Drive y Unidades de Almacenamiento</strong></h3>
+<h4 id="objetivo"><strong>Objetivo</strong>:</h4>
+<p>Explicar qué es un pen drive, cómo funciona y su relación con las unidades de almacenamiento en general.</p>
+<h4 id="puntos-clave"><strong>Puntos clave</strong>:</h4>
+<ol>
+<li>
+<p><strong>Unidades de Almacenamiento</strong>:</p>
+</li>
+<li>
+<p><strong>Definición</strong>: Las unidades de almacenamiento son dispositivos que se utilizan para guardar información en los ordenadores. Existen dos tipos:</p>
+<ul>
+<li><strong>Primarias</strong>: Como la RAM, que es temporal y solo se utiliza mientras el ordenador está encendido.</li>
+<li><strong>Secundarias</strong>: Son dispositivos de almacenamiento permanente como los <strong>discos duros</strong> (HDD), <strong>unidades de estado sólido</strong> (SSD), <strong>USB</strong>, <strong>tarjetas SD</strong>, etc.</li>
+<li>
+<p><strong>Tipos de almacenamiento</strong>:</p>
+</li>
+<li>
+<p><strong>HDD (Hard Disk Drive)</strong>: Dispositivos que almacenan datos de forma magnética. Son más lentos y tienen mayor capacidad, pero a un costo más bajo.</p>
+</li>
+<li><strong>SSD (Solid State Drive)</strong>: Más rápidos que los HDD, pero más caros y con menor capacidad. Usan memoria flash para almacenar los datos.</li>
+<li><strong>USB (Pen Drive)</strong>: Son pequeños, portátiles y permiten transferir información de un dispositivo a otro. El tamaño comúnmente varía entre 4GB y 128GB.</li>
+</ul>
+</li>
+<li>
+<p><strong>Cómo se mide la capacidad</strong>:</p>
+</li>
+<li>
+<p>La capacidad se mide en <strong>gigabytes (GB)</strong> y <strong>terabytes (TB)</strong>. Un pen drive generalmente tiene entre 4GB y 128GB de capacidad.</p>
+</li>
+</ol>
+<h4 id="actividad"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Conectar el pen drive al ordenador</strong>: Los estudiantes deben conectar su pen drive y <strong>explorar el dispositivo</strong> a través del explorador de archivos.</li>
+<li><strong>Crear carpetas en el pen drive</strong>: Pide a los estudiantes que creen carpetas como "Documentos", "Imágenes", "Videos" para organizar sus archivos.</li>
+</ul>
+<h4 id="recursos"><strong>Recursos</strong>:</h4>
+<ul>
+<li>
+<p><strong>Video introductorio a las unidades de almacenamiento</strong>: </p>
+<ul>
+<li><a href="https://youtu.be/8co2ADsKOUo?si=52PLge2KoSYamGRH">Video sobre unidades devalmacenamiento en general</a></li>
+<li><a href="https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/unidades-de-almacenamiento-de-datos/?gad_campaignid=23478842300&amp;gad_source=2&amp;gclid=EAIaIQobChMIgtig_pWhkgMV1JJQBh0GrhtEEAEYASAAEgLXevD_BwE&amp;gclsrc=aw.ds&amp;hsa_acc=5236922868&amp;hsa_cam=23473784394&amp;hsa_net=adwords&amp;hsa_src=x&amp;hsa_ver=3&amp;itc=9GFU87B5-5ICVBT-G1SF5SH&amp;utm_content=%7Badgroup%7D&amp;utm_medium=ppc&amp;utm_source=adwords">Documento sobre unidades de almacenamiento</a></li>
+</ul>
+</li>
+<li>
+<p><strong>Video sobre dispositivos de alamacenamiento</strong>: </p>
+<ul>
+<li><a href="https://youtu.be/IaeF-DjLZW8?si=bcTLNWtWNn8h_QX1">Dispositivos de almacenamiento</a></li>
+<li><a href="https://www.youtube.com/watch?v=S03z1rVubiQ">Cómo funcionan los discos duros</a></li>
+</ul>
+</li>
+<li><strong>Enlace explicativo sobre las diferencias entre HDD y SSD</strong>: <a href="https://youtu.be/tut4twg9nAo?si=39OU2JrDr_3Dop2x">HDD vs SSD</a></li>
+</ul>
+<hr />
+<h3 id="1530-1600-guardar-informacion-del-navegador-en-el-pen-drive"><strong>15:30 - 16:00: Guardar Información del Navegador en el Pen Drive</strong></h3>
+<h4 id="objetivo_1"><strong>Objetivo</strong>:</h4>
+<p>Enseñar cómo descargar y guardar contenido desde el navegador (PDF, imágenes) en el pen drive, y cómo organizar esa información.</p>
+<h4 id="puntos-clave_1"><strong>Puntos clave</strong>:</h4>
+<ol>
+<li>
+<p><strong>Descargar contenido del navegador</strong>:</p>
+</li>
+<li>
+<p><strong>Archivos PDF</strong>: Explica cómo los estudiantes pueden descargar documentos PDF desde el navegador y guardarlos directamente en su pen drive.</p>
+</li>
+<li><strong>Imágenes</strong>: Muestra cómo guardar imágenes descargadas desde sitios web, asegurándose de que se guardan en el pen drive.</li>
+<li>
+<p><strong>Organización dentro del pen drive</strong>:</p>
+</li>
+<li>
+<p><strong>Carpetas</strong>: La importancia de crear carpetas dentro del pen drive para mantener los archivos organizados (por ejemplo, “Documentos”, “Imágenes”).</p>
+</li>
+</ol>
+<h4 id="actividad_1"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Descargar un archivo PDF y una imagen</strong> desde el navegador y guardarlos en el pen drive dentro de las carpetas correspondientes.</li>
+<li><strong>Organización del contenido</strong>: Crear subcarpetas (Ejemplo: "Artículos", "Presentaciones", etc.) dentro de las carpetas para una organización adecuada.</li>
+</ul>
+<h4 id="recursos_1"><strong>Recursos</strong>:</h4>
+<ul>
+<li><strong>Video sobre cómo descargar archivos y guardarlos en el pen drive</strong>: <a href="https://www.youtube.com/watch?v=d6Hj0OkQFJY">Cómo guardar PDFs y imágenes</a></li>
+</ul>
+<hr />
+<h3 id="1600-1630-generar-ficheros-y-guardarlos-en-el-pen-drive"><strong>16:00 - 16:30: Generar Ficheros y Guardarlos en el Pen Drive</strong></h3>
+<h4 id="objetivo_2"><strong>Objetivo</strong>:</h4>
+<p>Enseñar cómo generar documentos desde aplicaciones como Word, Excel, y guardarlos directamente en el pen drive.</p>
+<h4 id="puntos-clave_2"><strong>Puntos clave</strong>:</h4>
+<ol>
+<li>
+<p><strong>Generación de documentos desde aplicaciones</strong>:</p>
+</li>
+<li>
+<p><strong>Crear un documento en Word o Excel</strong>: Muestra cómo iniciar una nueva creación de documento o archivo desde cualquier aplicación ofimática.</p>
+</li>
+<li>
+<p><strong>Guardar el documento en el pen drive</strong>: Explica cómo elegir el pen drive como la ubicación de destino al guardar el archivo.</p>
+</li>
+<li>
+<p><strong>Exportar archivos</strong>:</p>
+</li>
+<li>
+<p>Los estudiantes deben aprender a <strong>exportar documentos</strong> desde aplicaciones como Word o Excel al pen drive.</p>
+</li>
+<li>
+<p><strong>Abrir documentos desde el pen drive</strong>:</p>
+</li>
+<li>
+<p><strong>Acceder a archivos desde el pen drive</strong> en otro dispositivo (por ejemplo, si usan otro ordenador para abrir el archivo guardado).</p>
+</li>
+</ol>
+<h4 id="actividad_2"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Crear un documento de Word</strong> o Excel, guardarlo en el pen drive y luego abrirlo desde otro ordenador (si se puede hacer en clase).</li>
+<li><strong>Exportar un archivo de una aplicación al pen drive</strong>: Los estudiantes deben aprender cómo exportar archivos de su elección (por ejemplo, presentación de PowerPoint o documento de texto) al pen drive.</li>
+</ul>
+<h4 id="recursos_2"><strong>Recursos</strong>:</h4>
+<ul>
+<li><strong>Video sobre cómo guardar documentos en el pen drive</strong>: <a href="https://www.youtube.com/watch?v=CHlwwtHfgMg">Guardar y exportar documentos</a></li>
+</ul>
+<hr />
+<h3 id="1630-1715-nociones-basicas-de-seguridad-informatica"><strong>16:30 - 17:15: Nociones Básicas de Seguridad Informática</strong></h3>
+<h4 id="objetivo_3"><strong>Objetivo</strong>:</h4>
+<p>Introducir a los estudiantes en las amenazas más comunes de seguridad informática y cómo protegerse.</p>
+<h4 id="puntos-clave_3"><strong>Puntos clave</strong>:</h4>
+<ol>
+<li>
+<p><strong>Amenazas comunes</strong>:</p>
+</li>
+<li>
+<p><strong>Virus y malware</strong>: Programas maliciosos que afectan el rendimiento del ordenador.</p>
+</li>
+<li><strong>Phishing</strong>: Trucos para robar datos personales (generalmente a través de correos electrónicos falsos).</li>
+<li><strong>Ransomware</strong>: Tipo de malware que bloquea los archivos del usuario y exige un pago para liberarlos.</li>
+<li><strong>Spyware y adware</strong>: Software que recopila datos del usuario sin su consentimiento.</li>
+<li>
+<p><strong>Redes Wi-Fi públicas</strong>: Riesgos de seguridad al conectarse a redes Wi-Fi públicas.</p>
+</li>
+<li>
+<p><strong>Buenas prácticas de seguridad informática</strong>:</p>
+</li>
+<li>
+<p><strong>Contraseñas seguras</strong>: Cómo crear contraseñas fuertes (mezcla de caracteres, símbolos, etc.).</p>
+</li>
+<li><strong>Antivirus y cortafuegos</strong>: Usar herramientas de seguridad como antivirus y cortafuegos para proteger los dispositivos.</li>
+<li><strong>Autenticación de dos factores (2FA)</strong>: Explicación de cómo activar 2FA para mayor seguridad.</li>
+</ol>
+<h4 id="actividad_3"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Crear una contraseña segura</strong> siguiendo las reglas de seguridad (usar una frase larga, incluir números, símbolos, etc.).</li>
+<li><strong>Ejercicio sobre phishing</strong>: Mostrar ejemplos de correos de phishing y discutir cómo identificarlos.</li>
+</ul>
+<h4 id="recursos_3"><strong>Recursos</strong>:</h4>
+<ul>
+<li><strong>Video sobre las principales amenazas de seguridad informática</strong>: <a href="https://youtu.be/fdwihua_8Vg?si=-28ZIOsvIknbbO3Y">Seguridad informática y sus amenazas</a></li>
+<li><strong>Página oficial sobre contraseñas seguras</strong>: <a href="https://youtu.be/I8AhGbzzego?si=kysZg8dy2kbrC6Gx">Guía de contraseñas seguras de INCIBE</a></li>
+</ul>
+<hr />
+<h3 id="1715-1800-descanso"><strong>17:15 - 18:00: Descanso</strong></h3>
+<p>Durante el descanso, los estudiantes pueden relajarse y explorar más recursos sobre seguridad informática en el sitio web de INCIBE si lo desean.</p>
+<hr />
+<h3 id="1800-1830-aplicaciones-de-gestion-de-contrasenas-llaveros"><strong>18:00 - 18:30: Aplicaciones de Gestión de Contraseñas (Llaveros)</strong></h3>
+<h4 id="objetivo_4"><strong>Objetivo</strong>:</h4>
+<p>Explicar qué son las aplicaciones de gestión de contraseñas y cómo pueden ayudar a mantenerlas seguras.</p>
+<h4 id="puntos-clave_4"><strong>Puntos clave</strong>:</h4>
+<ol>
+<li>
+<p><strong>Qué son los llaveros de contraseñas</strong>:</p>
+</li>
+<li>
+<p>Aplicaciones diseñadas para almacenar de manera segura las contraseñas de las cuentas del usuario.</p>
+</li>
+<li>
+<p>Ejemplos: <strong>Bitwarden</strong>, <strong>LastPass</strong>, <strong>1Password</strong>.</p>
+</li>
+<li>
+<p><strong>Ventajas de usar llaveros</strong>:</p>
+</li>
+<li>
+<p>Guardar contraseñas de manera cifrada y acceder a ellas de forma sencilla y segura.</p>
+</li>
+<li><strong>Seguridad mejorada</strong>: Usar un llavero es más seguro que recordar muchas contraseñas.</li>
+</ol>
+<h4 id="actividad_4"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Instalar una aplicación de gestión de contraseñas</strong> (Bitwarden, LastPass) y <strong>configurar una cuenta</strong>.</li>
+<li>Discutir las ventajas de usar llaveros de contraseñas para almacenar credenciales de manera segura.</li>
+</ul>
+<h4 id="recursos_4"><strong>Recursos</strong>:</h4>
+<ul>
+<li><strong>Video sobre cómo usar Bitwarden</strong>: <a href="https://www.youtube.com/watch?v=I8V2K_MhnoY">Bitwarden - Guía paso a paso</a></li>
+<li><strong>Enlace a LastPass</strong>: <a href="https://www.lastpass.com/start">LastPass - Iniciar con un llavero de contraseñas</a></li>
+</ul>
+<hr />
+<h3 id="1830-1900-incibe-que-es-y-como-utilizarlo"><strong>18:30 - 19:00: INCIBE - Qué es y Cómo Utilizarlo</strong></h3>
+<h4 id="objetivo_5"><strong>Objetivo</strong>:</h4>
+<p>Introducir el <strong>Instituto Nacional de Ciberseguridad (INCIBE)</strong> como una herramienta útil para mejorar la seguridad online.</p>
+<h4 id="puntos-clave_5"><strong>Puntos clave</strong>:</h4>
+<ol>
+<li>
+<p><strong>Qué es INCIBE</strong>:</p>
+</li>
+<li>
+<p>INCIBE es una entidad pública que ofrece recursos y formación sobre <strong>ciberseguridad</strong> tanto para usuarios particulares como para empresas.</p>
+</li>
+<li>
+<p>Proporciona <strong>guías</strong>, <strong>tutoriales</strong> y <strong>herramientas</strong> para proteger nuestros dispositivos.</p>
+</li>
+<li>
+<p><strong>Recursos útiles de INCIBE</strong>:</p>
+</li>
+<li>
+<p><strong>Guía sobre contraseñas seguras</strong>.</p>
+</li>
+<li><strong>Recursos sobre protección contra phishing</strong>.</li>
+<li>Información sobre cómo protegerse de amenazas online.</li>
+</ol>
+<h4 id="actividad_5"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Explorar INCIBE</strong>: Los estudiantes deben navegar por la página web de INCIBE y explorar los recursos sobre ciberseguridad que ofrece.</li>
+<li><strong>Discutir los recursos más útiles</strong>: Analizar qué recursos pueden ayudarles a mejorar su seguridad en línea.</li>
+</ul>
+<h4 id="recursos_5"><strong>Recursos</strong>:</h4>
+<ul>
+<li><strong>Sitio web de INCIBE</strong>: <a href="https://www.incibe.es">INCIBE - Ciberseguridad</a></li>
+<li><strong>Guía sobre contraseñas seguras de INCIBE</strong>: </li>
+<li><a href="https://www.incibe.es/ciudadania/formacion/infografias/ataques-contrasenas">Ataques a las contraseñas</a></li>
+<li><a href="https://www.incibe.es/ciudadania/tematicas/contrasenas-seguras">Crear contraseñas seguras</a></li>
+</ul>
+<hr />
+<h3 id="1900-1930-repaso-de-contrasenas-seguras-y-seguridad-en-la-web"><strong>19:00 - 19:30: Repaso de Contraseñas Seguras y Seguridad en la Web</strong></h3>
+<h4 id="objetivo_6"><strong>Objetivo</strong>:</h4>
+<p>Reforzar la importancia de las contraseñas seguras y discutir otros aspectos de la seguridad en línea.
+<a href="https://www.incibe.es/aprendeciberseguridad/phishing">Phishing</a></p>
+<h4 id="actividad_6"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Simulación de phishing</strong>: Mostrar un ejemplo de correo phishing y cómo evitar caer en la trampa.</li>
+<li><strong>Revisión rápida de las contraseñas seguras</strong>: Los estudiantes deben compartir las contraseñas seguras que crearon y discutir su complejidad.</li>
+</ul>
+<hr />
+<h3 id="1930-2000-cierre-de-la-clase-y-resolucion-de-dudas"><strong>19:30 - 20:00: Cierre de la Clase y Resolución de Dudas</strong></h3>
+<h4 id="objetivo_7"><strong>Objetivo</strong>:</h4>
+<p>Resumir lo aprendido durante la clase y resolver dudas.</p>
+<h4 id="actividad_7"><strong>Actividad</strong>:</h4>
+<ul>
+<li><strong>Preguntas y respuestas</strong>: Responder dudas generales sobre el uso del pen drive y la seguridad informática.</li>
+<li><strong>Reflexión de cierre</strong>: Preguntar cómo van a aplicar lo aprendido, como usar contraseñas seguras, proteger su información personal, etc.</li>
+</ul>
+<hr />
+<h2 id="resumen-de-la-clase-del-dia-3"><strong>Resumen de la clase del Día 3</strong></h2>
+<ul>
+<li><strong>Total:</strong> 5 horas (con 30 minutos de descanso).</li>
+<li>
+<p><strong>Contenido cubierto:</strong></p>
+</li>
+<li>
+<p><strong>Uso del Pen Drive</strong>: Guardar, organizar y transferir archivos desde el navegador o aplicaciones.</p>
+</li>
+<li><strong>Seguridad Informática</strong>: Creación de contraseñas seguras, gestión de contraseñas, protección contra amenazas online.</li>
+<li><strong>INCIBE</strong>: Introducción a los recursos básicos de seguridad.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
