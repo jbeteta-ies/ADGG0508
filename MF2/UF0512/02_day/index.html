@@ -1,0 +1,1325 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Material del curso ADGG0058 - Grabación de datos">
+      
+      
+        <meta name="author" content="Javier Beteta">
+      
+      
+        <link rel="canonical" href="https://jbeteta-ies.github.io/ADGG0058/MF2/UF0512/02_day/">
+      
+      
+        <link rel="prev" href="../01_day/">
+      
+      
+        <link rel="next" href="../03_day/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>dia2 - ADGG0058 - Grabación de datos</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#dia-2-introduccion-al-mantenimiento-de-perifericos-y-diagnostico-de-fallos-comunes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="ADGG0058 - Grabación de datos" class="md-header__button md-logo" aria-label="ADGG0058 - Grabación de datos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ADGG0058 - Grabación de datos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              dia2
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="ADGG0058 - Grabación de datos" class="md-nav__button md-logo" aria-label="ADGG0058 - Grabación de datos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ADGG0058 - Grabación de datos
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UF0512 (Transmisión de datos)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UF0512 (Transmisión de datos)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../uf0512/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia2
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#horario-1500-2000-con-descanso-de-1715-a-1800" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1500-1530-ergonomia-y-seguridad-en-la-conexion-y-desconexion-de-equipos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:00 - 15:30: Ergonomía y Seguridad en la Conexión y Desconexión de Equipos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1530-1600-mantenimiento-de-perifericos-teclado-y-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:30 - 16:00: Mantenimiento de Periféricos - Teclado y Ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1600-1630-mantenimiento-de-perifericos-impresoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:00 - 16:30: Mantenimiento de Periféricos - Impresoras
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1630-1700-fallos-comunes-en-perifericos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:30 - 17:00: Fallos Comunes en Periféricos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1715-1800-descanso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17:15 - 18:00: Descanso
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1800-1830-explicacion-del-funcionamiento-fisico-de-dispositivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:00 - 18:30: Explicación del Funcionamiento Físico de Dispositivos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1830-1900-deteccion-y-diagnostico-de-fallos-comunes-en-los-dispositivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:30 - 19:00: Detección y Diagnóstico de Fallos Comunes en los Dispositivos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1900-1930-repaso-y-resolucion-de-dudas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:00 - 19:30: Repaso y Resolución de Dudas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1930-2000-resumen-y-cierre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:30 - 20:00: Resumen y Cierre
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-de-la-clase-del-dia-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen de la clase del Día 2
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MF0973_1 (Grabación de datos)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MF0973_1 (Grabación de datos)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/mf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/01_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/02_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/03_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/04_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/05_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#horario-1500-2000-con-descanso-de-1715-a-1800" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1500-1530-ergonomia-y-seguridad-en-la-conexion-y-desconexion-de-equipos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:00 - 15:30: Ergonomía y Seguridad en la Conexión y Desconexión de Equipos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1530-1600-mantenimiento-de-perifericos-teclado-y-raton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:30 - 16:00: Mantenimiento de Periféricos - Teclado y Ratón
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1600-1630-mantenimiento-de-perifericos-impresoras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:00 - 16:30: Mantenimiento de Periféricos - Impresoras
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1630-1700-fallos-comunes-en-perifericos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:30 - 17:00: Fallos Comunes en Periféricos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1715-1800-descanso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17:15 - 18:00: Descanso
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1800-1830-explicacion-del-funcionamiento-fisico-de-dispositivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:00 - 18:30: Explicación del Funcionamiento Físico de Dispositivos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1830-1900-deteccion-y-diagnostico-de-fallos-comunes-en-los-dispositivos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:30 - 19:00: Detección y Diagnóstico de Fallos Comunes en los Dispositivos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1900-1930-repaso-y-resolucion-de-dudas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:00 - 19:30: Repaso y Resolución de Dudas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1930-2000-resumen-y-cierre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:30 - 20:00: Resumen y Cierre
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-de-la-clase-del-dia-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen de la clase del Día 2
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="dia-2-introduccion-al-mantenimiento-de-perifericos-y-diagnostico-de-fallos-comunes"><strong>Día 2: Introducción al Mantenimiento de Periféricos y Diagnóstico de Fallos Comunes</strong></h1>
+<h2 id="horario-1500-2000-con-descanso-de-1715-a-1800"><strong>Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)</strong></h2>
+<hr />
+<h3 id="1500-1530-ergonomia-y-seguridad-en-la-conexion-y-desconexion-de-equipos"><strong>15:00 - 15:30: Ergonomía y Seguridad en la Conexión y Desconexión de Equipos</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Explicar la importancia de mantener una buena postura al trabajar con equipos informáticos y cómo conectar y desconectar los dispositivos de forma segura.</li>
+<li><strong>Contenido:</strong></li>
+<li><strong>Ergonomía:</strong>  <ul>
+<li>Explicación de cómo ajustar la postura (silla, teclado, pantalla) para prevenir problemas de salud.</li>
+<li>Importancia de mantener una postura correcta durante largas jornadas frente al ordenador.</li>
+</ul>
+</li>
+<li>
+<p><strong>Seguridad al conectar/desconectar equipos:</strong>  </p>
+<ul>
+<li>Procedimientos adecuados para conectar y desconectar dispositivos (teclado, ratón, monitor) sin causar daños al equipo.</li>
+<li><strong>Riesgos comunes</strong> al conectar dispositivos sin precauciones adecuadas (riesgos eléctricos, daños a los puertos, etc.).</li>
+</ul>
+</li>
+<li>
+<p><strong>Video:</strong>  </p>
+</li>
+<li>
+<p>Proyecta un video corto o usa un recurso en línea que explique la importancia de la ergonomía y la seguridad informática. Hay muchos videos breves en YouTube que podrían ser útiles, por ejemplo:</p>
+<ul>
+<li><strong>Ergonomía al trabajar con el ordenador:</strong> <a href="https://www.youtube.com/watch?v=_oXfulNGc7c&amp;list=PLOOnKbtHeXKMHgHyLwdnYryc4SON7LQTw">Video de ergonomía en el lugar de trabajo</a>.</li>
+<li><strong>Seguridad informática básica:</strong> <a href="https://www.youtube.com/watch?v=NqIx33damZI">Video de seguridad informática básica</a>.</li>
+</ul>
+</li>
+<li>
+<p><strong>Actividad:</strong>  </p>
+</li>
+<li><strong>Simulación de conexión/desconexión de equipos</strong>: Explica y demuestra cómo conectar y desconectar correctamente los dispositivos (puedes usar diagramas o imágenes si no tienes equipos disponibles).</li>
+<li><strong>Práctica de postura</strong>: Pide a los estudiantes que ajusten su silla, pantalla y teclado siguiendo las pautas de ergonomía.</li>
+</ul>
+<hr />
+<h3 id="1530-1600-mantenimiento-de-perifericos-teclado-y-raton"><strong>15:30 - 16:00: Mantenimiento de Periféricos - Teclado y Ratón</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Explicar cómo se realiza el mantenimiento básico de los periféricos más comunes: teclado y ratón.</li>
+<li><strong>Contenido:</strong></li>
+<li><strong>Teclado:</strong><ul>
+<li>Limpieza y mantenimiento básico.</li>
+<li>Solución de problemas comunes (teclas que no funcionan).</li>
+</ul>
+</li>
+<li><strong>Ratón:</strong><ul>
+<li>Limpieza y mantenimiento (mantenimiento de ratones ópticos y láser).</li>
+<li>Diagnóstico de fallos comunes (ratón que no responde o se mueve erráticamente).</li>
+</ul>
+</li>
+<li><strong>Videos:</strong>  </li>
+<li><strong>Mantenimiento de teclado:</strong> <a href="https://www.youtube.com/watch?v=lAqsLxUkq6s">Video</a></li>
+<li>
+<p><strong>Mantenimiento de ratón:</strong> <a href="https://www.youtube.com/watch?v=ZMFtYgUNmmI">Video</a></p>
+</li>
+<li>
+<p><strong>Actividad:</strong>  </p>
+</li>
+<li>Después de ver los videos, los estudiantes discutirán en grupos las prácticas mostradas.</li>
+<li><strong>Simulación de mantenimiento de teclado y ratón:</strong> Si tienes ratones o teclados disponibles, los estudiantes pueden practicar la limpieza de estos dispositivos.</li>
+</ul>
+<hr />
+<h3 id="1600-1630-mantenimiento-de-perifericos-impresoras"><strong>16:00 - 16:30: Mantenimiento de Periféricos - Impresoras</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Explicar el mantenimiento básico de impresoras, enfocándose en la <strong>Epson</strong> (puedes adaptar a cualquier tipo de impresora).</li>
+<li><strong>Contenido:</strong></li>
+<li>Tipos de fallos comunes en las impresoras (atascos de papel, falta de tinta, impresiones de mala calidad).</li>
+<li>Mantenimiento básico: limpieza, cambios de cartuchos, etc.</li>
+<li><strong>Video:</strong>  </li>
+<li>
+<p><strong>Mantenimiento de impresora Epson:</strong> <a href="https://www.youtube.com/watch?v=4ppgjjztdwY">Video</a></p>
+</li>
+<li>
+<p><strong>Actividad:</strong>  </p>
+</li>
+<li><strong>Simulación de mantenimiento de impresora:</strong> Si tienes una impresora en clase, haz una demostración de limpieza y mantenimiento básico.</li>
+<li><strong>Discusión:</strong> Preguntar a los estudiantes si han tenido problemas con sus impresoras y cómo los resolvieron.</li>
+</ul>
+<hr />
+<h3 id="1630-1700-fallos-comunes-en-perifericos"><strong>16:30 - 17:00: Fallos Comunes en Periféricos</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Identificar fallos comunes en periféricos (teclado, ratón, impresoras) y cómo diagnosticarlos.</li>
+<li><strong>Contenido:</strong></li>
+<li>Diagnóstico de fallos en periféricos: ¿Por qué un teclado no responde? ¿Por qué el ratón no se mueve correctamente? ¿Por qué una impresora no imprime?</li>
+<li>Soluciones comunes para problemas de hardware en periféricos.</li>
+<li><strong>Video:</strong>  </li>
+<li>
+<p><strong>Fallos comunes en periféricos:</strong> <a href="https://www.youtube.com/watch?v=bz2J6xILf4Y">Video</a></p>
+</li>
+<li>
+<p><strong>Actividad:</strong>  </p>
+</li>
+<li><strong>Simulación de diagnóstico de fallos:</strong> Presenta situaciones en las que los periféricos no funcionan correctamente y pide a los estudiantes que identifiquen el problema y sugieran soluciones.</li>
+<li>Los estudiantes pueden practicar el diagnóstico de problemas en dispositivos simulados (ratón que no se mueve, teclado con teclas que no responden, etc.).</li>
+</ul>
+<hr />
+<h3 id="1715-1800-descanso"><strong>17:15 - 18:00: Descanso</strong></h3>
+<p>Durante el descanso, los estudiantes pueden relajarse y, si lo desean, ver videos cortos adicionales sobre mantenimiento de periféricos. Aprovecha para resolver cualquier duda que surja.</p>
+<hr />
+<h3 id="1800-1830-explicacion-del-funcionamiento-fisico-de-dispositivos"><strong>18:00 - 18:30: Explicación del Funcionamiento Físico de Dispositivos</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Explicar el funcionamiento básico de dispositivos como el teclado, ratón, pantallas e impresoras, y discos duros.</li>
+<li><strong>Contenido:</strong></li>
+<li><strong>Teclado:</strong> Explicación de cómo funcionan los teclados (tecnología de membrana vs. mecánicos).</li>
+<li><strong>Ratón:</strong> Diferencias entre ratón óptico, láser e inalámbrico, y su funcionamiento.</li>
+<li><strong>Pantallas:</strong> Diferentes tipos de pantallas (LCD, LED, OLED) y cómo funcionan.</li>
+<li><strong>Impresoras:</strong> Tipos de impresoras (inyección de tinta, láser) y su funcionamiento.</li>
+<li>
+<p><strong>Discos Duros:</strong> Diferencia entre HDD y SSD, cómo almacenan datos.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong>  </p>
+</li>
+<li><strong>Demostración física:</strong> Si tienes dispositivos disponibles, muestra cómo conectar y desconectar los periféricos y explica su funcionamiento de manera visual.</li>
+<li><strong>Discusión:</strong> Pregunta a los estudiantes si alguna vez han tenido problemas con estos dispositivos y cómo los resolvieron.</li>
+</ul>
+<hr />
+<h3 id="1830-1900-deteccion-y-diagnostico-de-fallos-comunes-en-los-dispositivos"><strong>18:30 - 19:00: Detección y Diagnóstico de Fallos Comunes en los Dispositivos</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Enseñar a los estudiantes a diagnosticar fallos comunes en los dispositivos, tales como problemas de conexión, mal funcionamiento y otros errores típicos.</li>
+<li><strong>Contenido:</strong></li>
+<li>Diagnóstico de fallos en <strong>teclados</strong>, <strong>ratones</strong>, <strong>pantallas</strong>, <strong>impresoras</strong> y <strong>discos duros</strong>.</li>
+<li>
+<p>Soluciones comunes y procedimientos de prueba para identificar la causa del fallo.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong>  </p>
+</li>
+<li><strong>Ejercicio práctico:</strong> Presenta varios fallos de dispositivos (teclado no responde, ratón que no se mueve, impresora atascada) y pide a los estudiantes que identifiquen el problema y lo resuelvan en equipos.</li>
+<li>Los estudiantes deben proponer una serie de pasos para resolver cada problema.</li>
+</ul>
+<hr />
+<h3 id="1900-1930-repaso-y-resolucion-de-dudas"><strong>19:00 - 19:30: Repaso y Resolución de Dudas</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Repasar los conceptos clave de la clase y resolver cualquier duda que los estudiantes puedan tener.</li>
+<li><strong>Actividad:</strong>  </li>
+<li><strong>Preguntas rápidas de repaso:</strong> Hacer preguntas para asegurarse de que los estudiantes han comprendido los conceptos tratados (mantenimiento de dispositivos, diagnóstico de fallos, etc.).</li>
+<li><strong>Discusión abierta:</strong> Invitar a los estudiantes a compartir sus experiencias previas con el mantenimiento de dispositivos y solucionar dudas.</li>
+</ul>
+<hr />
+<h3 id="1930-2000-resumen-y-cierre"><strong>19:30 - 20:00: Resumen y Cierre</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Resumir lo aprendido en el día y dar un cierre efectivo a la clase.</li>
+<li><strong>Contenido:</strong>  </li>
+<li>
+<p>Resumir los puntos más importantes: mantenimiento de periféricos, diagnóstico de fallos, funcionamiento de dispositivos.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong>  </p>
+</li>
+<li><strong>Ejercicio de cierre:</strong> Pide a los estudiantes que mencionen una cosa que han aprendido hoy y cómo podrían aplicar ese conocimiento en la práctica.</li>
+<li><strong>Evaluación rápida:</strong> Un breve cuestionario o reflexión de lo aprendido.</li>
+</ul>
+<hr />
+<h2 id="resumen-de-la-clase-del-dia-2"><strong>Resumen de la clase del Día 2</strong></h2>
+<ul>
+<li><strong>Total:</strong> 5 horas, con <strong>30 minutos de descanso</strong>.</li>
+<li><strong>Contenido cubierto:</strong></li>
+<li>Mantenimiento y funcionamiento de <strong>teclados</strong>, <strong>ratones</strong>, <strong>impresoras</strong>, <strong>pantallas</strong> y <strong>discos duros</strong>.</li>
+<li>Diagnóstico y resolución de <strong>fallos comunes</strong> en dispositivos periféricos.</li>
+<li>Videos sobre mantenimiento y fallos comunes, junto con actividades prácticas.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

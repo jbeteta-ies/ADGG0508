@@ -1,0 +1,1387 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Material del curso ADGG0058 - Grabación de datos">
+      
+      
+        <meta name="author" content="Javier Beteta">
+      
+      
+        <link rel="canonical" href="https://jbeteta-ies.github.io/ADGG0058/MF2/UF0512/04_day/">
+      
+      
+        <link rel="prev" href="../03_day/">
+      
+      
+        <link rel="next" href="../05_day/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>dia4 - ADGG0058 - Grabación de datos</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#dia-4-transmision-interna-de-documentos-parte-1-y-seguridad-en-la-transmision-de-informacion" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="ADGG0058 - Grabación de datos" class="md-header__button md-logo" aria-label="ADGG0058 - Grabación de datos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ADGG0058 - Grabación de datos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              dia4
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="ADGG0058 - Grabación de datos" class="md-nav__button md-logo" aria-label="ADGG0058 - Grabación de datos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ADGG0058 - Grabación de datos
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UF0512 (Transmisión de datos)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UF0512 (Transmisión de datos)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../uf0512/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia4
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#horario-1500-2000-con-descanso-de-1715-a-1800" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Introducción:
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esquema-del-temario-oficial-para-el-dia-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Esquema del Temario Oficial para el Día 4:
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cronograma-detallado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cronograma Detallado:
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cronograma Detallado:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1500-1530-la-actitud-de-escucha-activa-en-la-recepcion-de-instrucciones-de-trabajo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:00 - 15:30: La Actitud de Escucha Activa en la Recepción de Instrucciones de Trabajo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1530-1600-incidencias-en-la-transmision-de-documentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:30 - 16:00: Incidencias en la Transmisión de Documentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1600-1630-entrega-de-la-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:00 - 16:30: Entrega de la Documentación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1630-1700-transmision-interna-informatizada-de-documentos-correo-electronico-parte-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:30 - 17:00: Transmisión Interna Informatizada de Documentos - Correo Electrónico (Parte 1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1715-1800-descanso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17:15 - 18:00: Descanso
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1800-1830-transmision-interna-informatizada-de-documentos-uso-de-intranet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:00 - 18:30: Transmisión Interna Informatizada de Documentos - Uso de Intranet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1830-1900-normas-de-seguridad-que-garantizan-la-confidencialidad-en-la-transmision-de-informacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:30 - 19:00: Normas de Seguridad que Garantizan la Confidencialidad en la Transmisión de Información
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1900-1930-repaso-general-y-discusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:00 - 19:30: Repaso General y Discusión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1930-2000-cierre-de-la-clase-y-resolucion-de-dudas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:30 - 20:00: Cierre de la Clase y Resolución de Dudas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-del-dia-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen del Día 4
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MF0973_1 (Grabación de datos)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MF0973_1 (Grabación de datos)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/mf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/01_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/02_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/03_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/04_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../MF1/05_day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dia5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#horario-1500-2000-con-descanso-de-1715-a-1800" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Introducción:
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#esquema-del-temario-oficial-para-el-dia-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Esquema del Temario Oficial para el Día 4:
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cronograma-detallado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cronograma Detallado:
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cronograma Detallado:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1500-1530-la-actitud-de-escucha-activa-en-la-recepcion-de-instrucciones-de-trabajo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:00 - 15:30: La Actitud de Escucha Activa en la Recepción de Instrucciones de Trabajo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1530-1600-incidencias-en-la-transmision-de-documentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15:30 - 16:00: Incidencias en la Transmisión de Documentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1600-1630-entrega-de-la-documentacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:00 - 16:30: Entrega de la Documentación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1630-1700-transmision-interna-informatizada-de-documentos-correo-electronico-parte-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16:30 - 17:00: Transmisión Interna Informatizada de Documentos - Correo Electrónico (Parte 1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1715-1800-descanso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17:15 - 18:00: Descanso
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1800-1830-transmision-interna-informatizada-de-documentos-uso-de-intranet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:00 - 18:30: Transmisión Interna Informatizada de Documentos - Uso de Intranet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1830-1900-normas-de-seguridad-que-garantizan-la-confidencialidad-en-la-transmision-de-informacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18:30 - 19:00: Normas de Seguridad que Garantizan la Confidencialidad en la Transmisión de Información
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1900-1930-repaso-general-y-discusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:00 - 19:30: Repaso General y Discusión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1930-2000-cierre-de-la-clase-y-resolucion-de-dudas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19:30 - 20:00: Cierre de la Clase y Resolución de Dudas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-del-dia-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen del Día 4
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="dia-4-transmision-interna-de-documentos-parte-1-y-seguridad-en-la-transmision-de-informacion"><strong>Día 4: Transmisión Interna de Documentos (Parte 1) y Seguridad en la Transmisión de Información</strong></h1>
+<h2 id="horario-1500-2000-con-descanso-de-1715-a-1800"><strong>Horario: 15:00 - 20:00 (Con descanso de 17:15 a 18:00)</strong></h2>
+<hr />
+<h2 id="introduccion"><strong>Introducción:</strong></h2>
+<p>En el <strong>Día 4</strong>, continuaremos profundizando en el <strong>tema de la transmisión de documentos</strong> en el ámbito laboral. Empezaremos con la <strong>transmisión interna de documentos</strong>, tanto en su modalidad <strong>manual</strong> como <strong>informatizada</strong>, y abordaremos las <strong>normas de seguridad</strong> que deben aplicarse al enviar y recibir información en cualquier formato.</p>
+<p>Además, veremos cómo usar el <strong>correo electrónico</strong> de manera segura y cómo organizar la <strong>intranet</strong> de la organización para el intercambio de documentos. También repasaremos la <strong>escucha activa</strong>, una habilidad importante para asegurar la correcta transmisión y recepción de la documentación.</p>
+<hr />
+<h2 id="esquema-del-temario-oficial-para-el-dia-4"><strong>Esquema del Temario Oficial para el Día 4:</strong></h2>
+<table>
+<thead>
+<tr>
+<th><strong>Temario</strong></th>
+<th><strong>Subtemas</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tema 2: Transmisión Interna Personal de Documentación</strong></td>
+<td>2.1. Actitud de escucha activa en la recepción de instrucciones de trabajo.</td>
+</tr>
+<tr>
+<td></td>
+<td>2.2. Incidencias en la transmisión de documentos.</td>
+</tr>
+<tr>
+<td></td>
+<td>2.3. Entrega de la documentación.</td>
+</tr>
+<tr>
+<td><strong>Tema 3: Transmisión Interna Informatizada de Documentos</strong></td>
+<td>3.1. Uso del correo electrónico (Parte 1): Redacción, envío y organización.</td>
+</tr>
+<tr>
+<td></td>
+<td>3.2. Uso de intranet para la transmisión de documentos.</td>
+</tr>
+<tr>
+<td><strong>Tema 4: Normas de Seguridad</strong></td>
+<td>4.1. Seguridad en la transmisión de información por correo electrónico.</td>
+</tr>
+<tr>
+<td></td>
+<td>4.2. Confidencialidad y protección de datos.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="cronograma-detallado"><strong>Cronograma Detallado:</strong></h2>
+<h3 id="1500-1530-la-actitud-de-escucha-activa-en-la-recepcion-de-instrucciones-de-trabajo"><strong>15:00 - 15:30: La Actitud de Escucha Activa en la Recepción de Instrucciones de Trabajo</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Desarrollar la capacidad de <strong>escucha activa</strong> para la correcta recepción y transmisión de instrucciones.</li>
+<li><strong>Contenido:</strong> </li>
+<li><strong>Escucha activa</strong>: Es el proceso de prestar atención, interpretar y responder de manera adecuada a las instrucciones recibidas.</li>
+<li>
+<p><strong>Tipos de comunicación</strong>: Cómo se comunican las instrucciones en un entorno de trabajo.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong></p>
+</li>
+<li><strong>Ejercicio de escucha activa</strong>: Simulación de una situación en la que los estudiantes deben recibir y transmitir instrucciones sobre una tarea o documento, demostrando su comprensión de la información.</li>
+</ul>
+<hr />
+<h3 id="1530-1600-incidencias-en-la-transmision-de-documentos"><strong>15:30 - 16:00: Incidencias en la Transmisión de Documentos</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Identificar y resolver incidencias comunes durante la transmisión de documentos.</li>
+<li><strong>Contenido:</strong> </li>
+<li><strong>Protocolo en la transmisión de documentos</strong>: Cómo manejar problemas cuando los documentos entregados no son correctos o están incompletos.</li>
+<li>
+<p><strong>Resolución de incidencias</strong>: Procedimientos para resolver problemas durante la transmisión.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong></p>
+</li>
+<li><strong>Simulación de incidencias</strong>: Los estudiantes deben resolver un fallo en la entrega de documentos, simulando que los documentos entregados no están completos o que no son los correctos.</li>
+</ul>
+<hr />
+<h3 id="1600-1630-entrega-de-la-documentacion"><strong>16:00 - 16:30: Entrega de la Documentación</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Asegurar que los estudiantes comprendan cómo entregar correctamente los documentos dentro de los plazos establecidos.</li>
+<li><strong>Contenido:</strong></li>
+<li><strong>Normas para la entrega de documentación</strong>: Verificar que los documentos sean correctos y completos antes de entregarlos.</li>
+<li>
+<p><strong>Organización en la entrega</strong>: ¿A quién y cuándo entregar los documentos?</p>
+</li>
+<li>
+<p><strong>Actividad:</strong></p>
+</li>
+<li><strong>Simulación de entrega de documentos</strong>: Los estudiantes deben entregar documentos simulados a un compañero, asegurándose de cumplir con los procedimientos y normas de organización.</li>
+</ul>
+<hr />
+<h3 id="1630-1700-transmision-interna-informatizada-de-documentos-correo-electronico-parte-1"><strong>16:30 - 17:00: Transmisión Interna Informatizada de Documentos - Correo Electrónico (Parte 1)</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Profundizar en el uso del <strong>correo electrónico</strong> como herramienta para la transmisión de documentos.</li>
+<li><strong>Contenido:</strong></li>
+<li><strong>Redacción y envío de correos electrónicos</strong>: Cómo redactar correos formales y seguros.</li>
+<li><strong>Adjuntar archivos</strong>: Instrucciones sobre cómo enviar documentos como archivos adjuntos en correos.</li>
+<li>
+<p><strong>Organización de la bandeja de entrada</strong>: Cómo organizar y clasificar los correos recibidos.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong></p>
+</li>
+<li><strong>Ejercicio práctico de correo electrónico</strong>: Los estudiantes redactan un correo electrónico, adjuntan un archivo y lo envían a un compañero.</li>
+<li><strong>Simulación de organización</strong>: Organizar correos en carpetas dentro de su bandeja de entrada.</li>
+</ul>
+<hr />
+<h3 id="1715-1800-descanso"><strong>17:15 - 18:00: Descanso</strong></h3>
+<hr />
+<h3 id="1800-1830-transmision-interna-informatizada-de-documentos-uso-de-intranet"><strong>18:00 - 18:30: Transmisión Interna Informatizada de Documentos - Uso de Intranet</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Introducir el uso de la <strong>intranet</strong> como medio de transmisión interna de documentos en las organizaciones.</li>
+<li><strong>Contenido:</strong></li>
+<li><strong>¿Qué es la intranet?</strong>: Explicación de cómo las organizaciones utilizan la intranet para almacenar y compartir documentos.</li>
+<li>
+<p><strong>Acceso y organización de documentos en la intranet</strong>: Cómo encontrar, guardar y organizar documentos en la intranet.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong></p>
+</li>
+<li><strong>Ejercicio práctico en la intranet</strong>: Los estudiantes acceden a una intranet simulada, buscan un documento, lo descargan y lo organizan en una carpeta correspondiente.</li>
+</ul>
+<hr />
+<h3 id="1830-1900-normas-de-seguridad-que-garantizan-la-confidencialidad-en-la-transmision-de-informacion"><strong>18:30 - 19:00: Normas de Seguridad que Garantizan la Confidencialidad en la Transmisión de Información</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Asegurar que los estudiantes comprendan las medidas de <strong>seguridad</strong> necesarias para proteger la información sensible durante su transmisión.</li>
+<li><strong>Contenido:</strong></li>
+<li><strong>Confidencialidad en la transmisión de información</strong>: Cómo proteger los datos personales o confidenciales.</li>
+<li>
+<p><strong>Autenticación y cifrado</strong>: Herramientas de seguridad como el cifrado de correos electrónicos y la autenticación de usuarios.</p>
+</li>
+<li>
+<p><strong>Actividad:</strong></p>
+</li>
+<li><strong>Simulación de envío seguro de documentos</strong>: Los estudiantes practican cómo cifrar un documento antes de enviarlo por correo electrónico.</li>
+</ul>
+<hr />
+<h3 id="1900-1930-repaso-general-y-discusion"><strong>19:00 - 19:30: Repaso General y Discusión</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Repasar los conceptos clave tratados durante la clase y resolver cualquier duda de los estudiantes.</li>
+<li><strong>Actividad:</strong></li>
+<li><strong>Preguntas y respuestas</strong>: Los estudiantes pueden plantear dudas sobre la transmisión de documentos manuales, por correo electrónico o intranet.</li>
+<li><strong>Reflexión</strong>: Preguntar cómo los estudiantes aplicarán las normas de seguridad y los procedimientos en sus entornos laborales.</li>
+</ul>
+<hr />
+<h3 id="1930-2000-cierre-de-la-clase-y-resolucion-de-dudas"><strong>19:30 - 20:00: Cierre de la Clase y Resolución de Dudas</strong></h3>
+<ul>
+<li><strong>Objetivo:</strong> Concluir la clase, resolver dudas y reforzar lo aprendido.</li>
+</ul>
+<hr />
+<h2 id="resumen-del-dia-4"><strong>Resumen del Día 4</strong></h2>
+<ul>
+<li><strong>Total:</strong> 5 horas (con 30 minutos de descanso).</li>
+<li><strong>Contenido cubierto:</strong></li>
+<li><strong>Transmisión interna de documentos</strong>: Manual y digital, uso de correo electrónico e intranet.</li>
+<li><strong>Normas de seguridad en la transmisión de documentos</strong>: Confidencialidad, autenticación y cifrado.</li>
+<li><strong>Prácticas de entrega segura de documentos</strong>.</li>
+</ul>
+<hr />
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
